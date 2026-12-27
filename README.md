@@ -42,6 +42,7 @@ Royalty Free License (RFL) : https://en.wikipedia.org/wiki/Royalty-free
 Creative Commons Attribution(CCA) : https://creativecommons.org/licenses/by/4.0/
 Pixabay Licence (PL) https://pixabay.com/de/service/license-summary/
 
+- Sir Erdees for https://sketchfab.com/3d-models/fire-extinguisher-0253bc18de06471e8413ad24ea49ce92 - CCA
 - valerij1987 for https://sketchfab.com/3d-models/hovercraft-inspired-by-far-cry-6-game-7535f0a6888647948c2d3d6fe91f5a1e - CCA
 - BenDodd for https://sketchfab.com/3d-models/spotlights-fe008fe860684a34bfb2ec7533ad98fa - CCA
 - Nyilonelycompany for https://sketchfab.com/3d-models/komodo-dragon-lizard-f4c8b2accf50495db3d64ca583f2a148 - FreeStandart
